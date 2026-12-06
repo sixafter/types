@@ -31,10 +31,10 @@ Please see the [godoc](https://pkg.go.dev/github.com/sixafter/types) for detaile
 To verify the integrity of the `types` source, run the following commands:
 
 ```sh
-# Fetch the latest release tag from GitHub API (e.g., "v1.61.0")
+# Fetch the latest release tag from GitHub API (e.g., "v1.62.0")
 TAG=$(curl -s https://api.github.com/repos/sixafter/types/releases/latest | jq -r .tag_name)
 
-# Remove the leading "v" for filenames (e.g., "v1.61.0" -> "1.61.0")
+# Remove the leading "v" for filenames (e.g., "v1.62.0" -> "1.62.0")
 VERSION=${TAG#v}
 
 # ---------------------------------------------------------------------
