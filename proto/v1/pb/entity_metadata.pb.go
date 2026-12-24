@@ -1,4 +1,4 @@
-// Copyright 2026 SIX AFTER, INC (SIX AFTER)
+// Copyright 2019 SIX AFTER, INC (SIX AFTER)
 //
 // SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: SIX AFTER, INC (SIX AFTER)

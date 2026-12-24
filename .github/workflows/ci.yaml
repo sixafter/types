@@ -1,4 +1,4 @@
-# Copyright 2026 SIX AFTER, INC (SIX AFTER)
+# Copyright 2019 SIX AFTER, INC (SIX AFTER)
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -61,7 +61,7 @@ jobs:
 
       # Ref: https://github.com/golangci/golangci-lint-action
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           args: --config=.golangci.yaml --verbose
   

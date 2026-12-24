@@ -1,4 +1,4 @@
-// Copyright 2026 SIX AFTER, INC (SIX AFTER)
+// Copyright 2019 SIX AFTER, INC (SIX AFTER)
 //
 // SPDX-License-Identifier: Apache-2.0
 // SPDX-FileCopyrightText: SIX AFTER, INC (SIX AFTER)
@@ -17,7 +17,7 @@
 
 module github.com/sixafter/types
 
-go 1.27
+go 1.27.5
 
 require (
 	github.com/stretchr/testify v1.12.1
