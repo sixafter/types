@@ -19,6 +19,19 @@ Date format: `YYYY-MM-DD`
 
 ---
 
+## [1.64.1] - 2026-12-31
+
+### Added
+### Changed
+- **debt:** Upgraded CI dependencies to their latest stable versions.
+
+### Deprecated
+### Removed
+### Fixed
+### Security
+
+---
+
 ## [1.64.0] - 2026-12-23
 
 ### Added
@@ -695,7 +708,8 @@ package sixafter.types.proto.v1;
 ### Fixed
 ### Security
 
-[Unreleased]: https://github.com/sixafter/types/compare/v1.64.0...HEAD
+[Unreleased]: https://github.com/sixafter/types/compare/v1.64.1...HEAD
+[1.64.1]: https://github.com/sixafter/types/compare/v1.64.0...v1.64.1
 [1.64.0]: https://github.com/sixafter/types/compare/v1.63.0...v1.64.0
 [1.63.0]: https://github.com/sixafter/types/compare/v1.62.0...v1.63.0
 [1.62.0]: https://github.com/sixafter/types/compare/v1.61.0...v1.62.0
